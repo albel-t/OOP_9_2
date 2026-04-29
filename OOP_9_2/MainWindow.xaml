@@ -1,0 +1,21 @@
+﻿<Window x:Class="OOP_9_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Калькулятор функций" Height="450" Width="600">
+
+    <StackPanel Margin="10">
+        <TextBlock Text="Количество функций (n):" Margin="5"/>
+        <TextBox x:Name="txtN" Margin="5" Width="100" Text="3"/>
+
+        <TextBlock Text="Точка X:" Margin="5"/>
+        <TextBox x:Name="txtX" Margin="5" Width="100" Text="2"/>
+
+        <Button x:Name="btnRun" Content="Выполнить" Margin="5" Width="100" Click="BtnRun_Click"/>
+
+        <TextBlock Text="Список функций:" Margin="5,10,5,0" FontWeight="Bold"/>
+        <ListBox x:Name="listFunctions" Height="150" Margin="5"/>
+
+        <TextBlock Text="Результаты:" Margin="5,10,5,0" FontWeight="Bold"/>
+        <ListBox x:Name="listResults" Height="150" Margin="5"/>
+    </StackPanel>
+</Window>
